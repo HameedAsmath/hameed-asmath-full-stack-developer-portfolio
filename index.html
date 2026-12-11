@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hameed Asmath, AI Full Stack Developer</title>
+<meta name="claude:search" content="Personal portfolio of an AI full stack developer, laid out like a distributed tracing tool. A career timeline and each project are shown as trace waterfalls whose spans you can click to read what each step does and why, alongside the problems each project solved, its stack and links. White page with coloured span bars.">
+<meta name="description" content="Hameed Asmath, AI full stack developer. Interfaces, APIs, data, models and infrastructure, shown as traces through real projects.">
+<meta property="og:title" content="Hameed Asmath, AI Full Stack Developer">
+<meta property="og:description" content="Every project traced end to end: interface, API, data, model and infrastructure.">
+<meta property="og:image" content="assets/hameed.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F1720'/%3E%3Crect x='5' y='8' width='14' height='4' rx='1' fill='%232F6BEA'/%3E%3Crect x='10' y='14' width='16' height='4' rx='1' fill='%230F8A7E'/%3E%3Crect x='14' y='20' width='9' height='4' rx='1' fill='%23D9822B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="bar">
+  <a class="who" href="#top"><img src="assets/hameed.jpg" alt="" width="32" height="32">Hameed Asmath</a>
+  <nav aria-label="Sections">
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="intro">
+    <h1>Hameed Asmath</h1>
+    <p class="role">AI full stack developer</p>
+    <p class="lede">I build the whole path a request takes: the interface you click, the API behind it, the data it touches, the model it asks and the infrastructure it runs on. Below, my career and my projects are drawn the way I debug systems, as traces.</p>
+    <ul class="links">
+      <li><a href="https://github.com/HameedAsmath">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/hameed-asmath-973462191">LinkedIn</a></li>
+      <li><a href="mailto:hameedasmath2001@gmail.com">hameedasmath2001@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <section class="career" aria-labelledby="career-title">
+    <div class="trace-head">
+      <h2 id="career-title">Career trace, 2019 to now</h2>
+      <div class="legend" aria-label="Span colours">
+        <span><i style="background:var(--edu)"></i>Education</span>
+        <span><i style="background:var(--work)"></i>Work</span>
+        <span><i style="background:var(--proj)"></i>Projects</span>
+      </div>
+      <button class="replay" type="button" data-replay="career">Replay</button>
+    </div>
+    <div class="trace" data-trace="career"></div>
+    <p class="note">Project spans follow each repository's commit history. Click any span for details.</p>
+  </section>
+
+  <section id="projects" class="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title" class="sec-title">Projects, each traced through the stack</h2>
+    <div class="legend layers" aria-label="Layer colours">
+      <span><i style="background:var(--ui)"></i>UI</span>
+      <span><i style="background:var(--api)"></i>API</span>
+      <span><i style="background:var(--data)"></i>Data</span>
+      <span><i style="background:var(--ai)"></i>AI</span>
+      <span><i style="background:var(--infra)"></i>Infra</span>
+      <em>Bars show the order and overlap of steps, not measured timings.</em>
+    </div>
+    <div id="project-list"></div>
+  </section>
+
+  <section id="skills" class="skills" aria-labelledby="skills-title">
+    <h2 id="skills-title" class="sec-title">Skills by layer</h2>
+    <dl>
+      <div><dt><i style="background:var(--ui)"></i>UI</dt><dd>React, Next.js, TypeScript, JavaScript, Redux Toolkit, Tailwind CSS, Monaco Editor, Flutter</dd></div>
+      <div><dt><i style="background:var(--api)"></i>API</dt><dd>Node.js, Express, Bun, Python, FastAPI, REST, WebSockets, SSE, WebRTC, JWT auth, Stripe, n8n</dd></div>
+      <div><dt><i style="background:var(--data)"></i>Data</dt><dd>MongoDB (Mongoose), PostgreSQL, Prisma, SQLAlchemy, Redis, Redis Streams, SQLite, Qdrant</dd></div>
+      <div><dt><i style="background:var(--ai)"></i>AI</dt><dd>LangGraph, Deep Agents, LangChain, LangMem, RAG, tool calling, Claude, OpenAI, Gemini, OpenAI Realtime, Deepgram, CLIP, ONNX Runtime, LoRA</dd></div>
+      <div><dt><i style="background:var(--infra)"></i>Infra</dt><dd>Docker, Kubernetes, AWS, Vercel, E2B, GitHub Actions, Prometheus, Grafana, k6, Pydantic Logfire, LangSmith</dd></div>
+    </dl>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Have a system that needs building end to end?</h2>
+    <p>I'm open to AI full stack roles. The quickest way to reach me is email.</p>
+    <ul class="links big">
+      <li><a href="mailto:hameedasmath2001@gmail.com">hameedasmath2001@gmail.com</a></li>
+      <li><a href="https://linkedin.com/in/hameed-asmath-973462191">LinkedIn</a></li>
+      <li><a href="https://github.com/HameedAsmath">GitHub</a></li>
+    </ul>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
